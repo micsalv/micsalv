@@ -1,11 +1,4 @@
-
-# Michele Salvemini
-
-**Teaching. Coding. Learning.**
-
-Computer Science Education | Interactive Learning | Educational Tools
-
----
+![Michele Salvemini — Teaching. Coding. Learning.](./banner.svg)
 
 ## Insegnare Informatica significa insegnare a ragionare.
 
