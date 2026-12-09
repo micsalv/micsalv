@@ -16,7 +16,7 @@ Escape room, flashcard e attività didattiche interattive per l'insegnamento del
 
 [Esplora il repository](https://github.com/micsalv/didattica-informatica)
 
-### BASE / LAB — Sistemi di numerazione
+### SwappyBase - Sistemi di numerazione
 
 Strumenti interattivi per comprendere i sistemi di numerazione e i procedimenti di conversione attraverso la visualizzazione dei singoli passaggi.
 
