@@ -1,30 +1,44 @@
-![Michele Salvemini — Teaching. Coding. Learning.](./banner.svg)
+![Michele Salvemini — Computer Science Education](./banner.svg)
 
-## Insegnare Informatica significa insegnare a ragionare.
+# Non insegno soltanto Informatica. Insegno a ragionare.
 
-Docente di Informatica presso il Liceo Scientifico - Scienze Applicate Galilei-Moro di Manfredonia.
+Docente di Informatica presso il Liceo Scientifico Galilei-Moro di Manfredonia — opzione Scienze Applicate.
 
-Progetto e condivido risorse didattiche interattive per favorire l'apprendimento attraverso il problem solving, la sperimentazione e la pratica laboratoriale.
+Credo in una didattica che nasce dalle domande, cresce attraverso la sperimentazione e si consolida con la pratica.
 
-## 01 / Educational Projects
+Credo che comprendere un errore possa insegnare più che ottenere una risposta corretta senza conoscerne il motivo.
 
-### Didattica Informatica
+Per questo progetto strumenti, laboratori e risorse che mettono lo studente al centro del processo di apprendimento.
 
-Escape room, flashcard e attività didattiche interattive per l'insegnamento dell'Informatica nella scuola secondaria di secondo grado.
+Da questa idea nasce **SALVEMINI / LAB**.
 
-**Ambiti:** C · C++ · HTML · CSS · Fondamenti di Informatica
+## 01 / SALVEMINI / LAB
 
-[Esplora il repository](https://github.com/micsalv/didattica-informatica)
+**Computer Science Education**
 
-### SwappyBase - Sistemi di numerazione
+Il mio laboratorio digitale. Risorse e strumenti interattivi per comprendere l'Informatica attraverso il ragionamento e la sperimentazione.
+
+Il portale riunisce laboratori, escape room, flashcard e risorse didattiche rivolte a studenti e docenti.
+
+[Esplora SALVEMINI / LAB](https://micsalv.github.io/) · [Repository del portale](https://github.com/micsalv/micsalv.github.io)
+
+## 02 / Progetti didattici
+
+### SwappyBase — Sistemi di numerazione
 
 Strumenti interattivi per comprendere i sistemi di numerazione e i procedimenti di conversione attraverso la visualizzazione dei singoli passaggi.
 
-**Ambiti:** Calcolo posizionale · Divisioni successive · Raggruppamenti dei bit
+[Accedi al laboratorio](https://micsalv.github.io/convertitori-binari/) · [Repository](https://github.com/micsalv/convertitori-binari)
 
-[Prova la web app](https://micsalv.github.io/convertitori-binari/) | [Codice sorgente](https://github.com/micsalv/convertitori-binari)
+### Didattica Informatica
 
-## 02 / Teaching Philosophy
+Escape room, flashcard e attività interattive per esercitarsi, consolidare le conoscenze e sviluppare il ragionamento.
+
+**Ambiti:** C · C++ · HTML · CSS · Fondamenti di Informatica
+
+[Esplora le risorse](https://micsalv.github.io/laboratori/) · [Repository](https://github.com/micsalv/didattica-informatica)
+
+## 03 / Il mio metodo
 
 **La programmazione è uno strumento. Il problem solving è la competenza.**
 
@@ -34,6 +48,10 @@ Strumenti interattivi per comprendere i sistemi di numerazione e i procedimenti 
 - L'errore è parte integrante dell'apprendimento.
 - La pratica consolida la teoria.
 
+**Think. Solve. Create.**
+
 ---
 
-Michele Salvemini · Computer Science Education · Italy
+Michele Salvemini · SALVEMINI / LAB - Computer Science Education
+
+Progetto didattico personale.
