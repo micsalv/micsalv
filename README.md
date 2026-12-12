@@ -48,7 +48,7 @@ Escape room, flashcard e attività interattive per esercitarsi, consolidare le c
 - L'errore è parte integrante dell'apprendimento.
 - La pratica consolida la teoria.
 
-**Think. Solve. Create.**
+**Think → Solve → Create**
 
 ---
 
